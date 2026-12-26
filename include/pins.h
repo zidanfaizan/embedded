@@ -9,4 +9,6 @@ constexpr int micSd = 33;
 constexpr int previous = 14;
 constexpr int next = 27;
 constexpr int select = 32;
+constexpr int piezo = 34;
+constexpr int buzzer = 23;
 }

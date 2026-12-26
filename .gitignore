@@ -1,0 +1,7 @@
+/.pio/
+/.cache/
+/.vscode/*
+!/.vscode/extensions.json
+!/.vscode/tasks.json
+/compile_commands.json
+/Konteks-Gemini.md
